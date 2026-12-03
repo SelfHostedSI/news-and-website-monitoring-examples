@@ -1,0 +1,17 @@
+{
+  "name": "news-and-website-monitoring-examples",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.11"
+  },
+  "scripts": {
+    "news": "node news-monitor.mjs",
+    "audit": "node seo-audit-report.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  }
+}
