@@ -1,0 +1,10 @@
+title = "gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "apify-api-token"
+description = "Apify API token"
+regex = '''apify_api_[A-Za-z0-9]{20,}'''
+keywords = ["apify_api_"]

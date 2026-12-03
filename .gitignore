@@ -1,0 +1,7 @@
+.env
+*.csv
+*.md.out
+report.md
+seen-articles.json
+node_modules/
+__pycache__/
