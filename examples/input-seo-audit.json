@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.example.com/"
+    }
+  ],
+  "maxPages": 50,
+  "outputMode": "both"
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "type": "page",
+    "website": "https://www.example.com/",
+    "url": "https://www.example.com/",
+    "statusCode": 200,
+    "score": 100,
+    "issues": []
+  },
+  {
+    "type": "page",
+    "website": "https://www.example.com/",
+    "url": "https://www.example.com/about",
+    "statusCode": 200,
+    "score": 72,
+    "issues": [
+      {
+        "code": "broken-internal-links",
+        "priority": "high",
+        "message": "1 broken internal link",
+        "fixHint": "Update or remove the link."
+      },
+      {
+        "code": "missing-h1",
+        "priority": "medium",
+        "message": "No h1 heading",
+        "fixHint": "Add one h1 heading."
+      }
+    ]
+  },
+  {
+    "type": "site-summary",
+    "website": "https://www.example.com/",
+    "averageScore": 86.0,
+    "pagesAudited": 2,
+    "pagesWithIssues": 1,
+    "issuesByPriority": {
+      "high": 1,
+      "medium": 1,
+      "low": 1
+    },
+    "brokenLinks": {
+      "internal": 1,
+      "external": 0
+    },
+    "siteIssues": [
+      {
+        "code": "sitemap-missing",
+        "priority": "low",
+        "message": "No sitemap found",
+        "fixHint": "Publish an XML sitemap.",
+        "exampleUrls": [
+          "https://www.example.com/"
+        ]
+      }
+    ],
+    "topFixes": [
+      {
+        "code": "broken-internal-links",
+        "priority": "high",
+        "title": "Broken internal links",
+        "pages": 1,
+        "fixHint": "Update or remove the link.",
+        "exampleUrls": [
+          "https://www.example.com/about"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "queries": [
+    "Your Brand",
+    "Competitor Name"
+  ],
+  "timeRange": "day",
+  "maxResultsPerQuery": 30,
+  "country": "us",
+  "language": "en"
+}

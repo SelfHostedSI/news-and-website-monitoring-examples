@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.example.com/news/1",
+    "title": "Your Brand opens a new office",
+    "source": "Example Daily",
+    "snippet": "Invented sample text.",
+    "publishedAt": "2026-11-21T06:00:00+00:00",
+    "timeText": "1 day ago",
+    "googleLink": "https://www.example.com/redirect/1",
+    "docId": "sample-doc-1",
+    "clusterId": "sample-cluster-1",
+    "query": "Your Brand",
+    "position": 1,
+    "country": "us",
+    "language": "en",
+    "scrapedAt": "2026-11-25T07:00:00+00:00"
+  },
+  {
+    "url": "https://www.example.com/news/2",
+    "title": "Competitor Name announces update",
+    "source": "Example Daily",
+    "snippet": "Invented sample text.",
+    "publishedAt": "2026-11-22T06:00:00+00:00",
+    "timeText": "1 day ago",
+    "googleLink": "https://www.example.com/redirect/2",
+    "docId": "sample-doc-2",
+    "clusterId": "sample-cluster-2",
+    "query": "Your Brand",
+    "position": 2,
+    "country": "us",
+    "language": "en",
+    "scrapedAt": "2026-11-25T07:00:00+00:00"
+  }
+]
